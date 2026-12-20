@@ -4,7 +4,7 @@
 [![Rank](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/Tienne0809/guilty-cat-entry-dec20/rank.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/leaderboard?utm_source=github&utm_medium=badge&utm_campaign=guilty-cat-entry-dec20)
 [![Reward](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/Tienne0809/guilty-cat-entry-dec20/reward.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/leaderboard?utm_source=github&utm_medium=badge&utm_campaign=guilty-cat-entry-dec20)
 
-A wordless 1024x1024 scene drawn entirely in code with Pillow: a ginger
+A wordless 1024x1024 scene drawn entirely in code with a pure-stdlib rasterizer: a ginger
 cat sits beside a freshly knocked-over coffee mug, one paw still in the
 spill, the other raised in protest, eyes sliding as far away from the
 evidence as they can go. Coffee paw prints, a crooked halo, sweat drops
@@ -18,7 +18,6 @@ PNG.
 ## Run
 
 ```bash
-pip install Pillow
 python3 main.py
 ```
 
